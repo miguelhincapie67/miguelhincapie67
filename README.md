@@ -5,7 +5,7 @@
 💡 I learn by building. Right now I'm focused on Python and AI, with the long-term goal of starting my own tech company 🚀
 
 ### 🔭 What I'm up to
-- 🔨 Building: Geoaid 🌱
+- 🔨 Building: Geoaid 🌱 (https://github.com/miguelhincapie67/geoaid)
 - 📚 Learning: Python, Git, and how LLMs work
 - 🤖 Exploring: ways AI can solve real problems for governments
 - 🎯 Goal: launch my first startup
