@@ -7,7 +7,7 @@
 ### 🔭 What I'm up to
 - 🔨 Building: Geoaid 🌱
 - 📚 Learning: Python, Git, and how LLMs work
-- 🤖 Exploring: ways AI can solve real problems for small businesses
+- 🤖 Exploring: ways AI can solve real problems for goverments
 - 🎯 Goal: launch my first startup
 
 ### 🛠️ Tech I use
